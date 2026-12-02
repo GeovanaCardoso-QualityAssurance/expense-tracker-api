@@ -1,6 +1,6 @@
 # 💰 Expense Tracker API
 
-API REST moderna para registo, controlo e resumo de despesas financeiras pessoais, desenvolvida com Python, FastAPI e persistência de dados com SQLite/SQLAlchemy.
+API REST moderna para registo, controle e resumo de despesas financeiras pessoais, desenvolvida com Python, FastAPI e persistência de dados com SQLite/SQLAlchemy.
 
 ---
 
