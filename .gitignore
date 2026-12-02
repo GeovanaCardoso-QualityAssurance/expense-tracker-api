@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+venv/
+.env
+despesas.db
+.pytest_cache/
